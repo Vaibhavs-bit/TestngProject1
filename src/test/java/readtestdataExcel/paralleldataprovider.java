@@ -53,7 +53,7 @@ public class paralleldataprovider
 			   {
 				   DataFormatter df=new DataFormatter();
 				 
-			      data[i][j]=df.formatCellValue(sheet.getRow(i+1).getCell(j));//to Convert AQny type of data into the String type of data
+			      data[i][j]=df.formatCellValue(sheet.getRow(i+1).getCell(j)); //to Convert AQny type of data into the String type of data
 			      
 			}
 			   

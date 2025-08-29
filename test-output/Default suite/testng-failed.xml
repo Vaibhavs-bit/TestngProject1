@@ -3,17 +3,11 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="Extentreportusingannotaions.Testclass">
+      <class name="RestAssured.Readthedatafromjson">
         <methods>
-          <include name="reportcode"/>
-          <include name="Orangehrm"/>
-          <include name="quitebrowser"/>
-          <include name="rahulshettyacademy"/>
-          <include name="loadreport"/>
-          <include name="setupforbrowser"/>
-          <include name="exitbroweser"/>
+          <include name="Objectjson"/>
         </methods>
-      </class> <!-- Extentreportusingannotaions.Testclass -->
+      </class> <!-- RestAssured.Readthedatafromjson -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

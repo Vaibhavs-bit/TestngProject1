@@ -1,19 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
 <suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
-  <listeners>
-    <listener class-name="PageObjectMode.Screeshotfailedtestcases"/>
-  </listeners>
-  <test thread-count="5" name="Test(failed)">
+  <test thread-count="5" parallel="classes" name="Test1(failed)">
     <classes>
-      <class name="PageObjectMode.LoginpageTestcases">
+      <class name="parallelExecution.orangeHRm">
         <methods>
-          <include name="setup"/>
-          <include name="Testcaseid1001"/>
-          <include name="teardown"/>
-          <include name="Testcaseid1002"/>
+          <include name="login"/>
         </methods>
-      </class> <!-- PageObjectMode.LoginpageTestcases -->
+      </class> <!-- parallelExecution.orangeHRm -->
+      <class name="parallelExecution.flipkart">
+        <methods>
+          <include name="login"/>
+        </methods>
+      </class> <!-- parallelExecution.flipkart -->
+      <class name="parallelExecution.Abhibus">
+        <methods>
+          <include name="login"/>
+        </methods>
+      </class> <!-- parallelExecution.Abhibus -->
+      <class name="parallelExecution.redbus">
+        <methods>
+          <include name="login"/>
+        </methods>
+      </class> <!-- parallelExecution.redbus -->
+      <class name="parallelExecution.rahulshetty">
+        <methods>
+          <include name="login"/>
+        </methods>
+      </class> <!-- parallelExecution.rahulshetty -->
+      <class name="parallelExecution.Zingbus">
+        <methods>
+          <include name="login"/>
+        </methods>
+      </class> <!-- parallelExecution.Zingbus -->
     </classes>
-  </test> <!-- Test(failed) -->
+  </test> <!-- Test1(failed) -->
 </suite> <!-- Failed suite [Suite] -->

@@ -37,9 +37,9 @@ public void Screenshotmethod(String Filename)
 	
 	if(Subfolderscrenshot == null)
 	{
-		LocalDateTime myDateObj = LocalDateTime.now();
-	    DateTimeFormatter myFormatObj = DateTimeFormatter.ofPattern("ddMMyyyyHHmmss");
-	     Subfolderscrenshot = myDateObj.format(myFormatObj);
+		  LocalDateTime myDateObj = LocalDateTime.now();
+	      DateTimeFormatter myFormatObj = DateTimeFormatter.ofPattern("ddMMyyyyHHmmss");
+	      Subfolderscrenshot = myDateObj.format(myFormatObj);
 	 	}	
  TakesScreenshot ts= ((TakesScreenshot)driver);
  File destination=ts.getScreenshotAs(OutputType.FILE);
